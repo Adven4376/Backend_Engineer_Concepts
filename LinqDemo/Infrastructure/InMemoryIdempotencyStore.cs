@@ -1,5 +1,5 @@
 using System.Collections.Concurrent;
-using IdempotencyDemo.Application;
+using IdempotencyDemo.Models;
 
 namespace IdempotencyDemo.Infrastructure;
 
